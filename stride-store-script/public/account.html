@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="""en"></html>
+<head></head>
+    <meta charset="""UTF-8">
+    <meta name="""viewport" content="""width=device-width, initial-scale=""1.0">
+    <title></title>My account | Stride</title>
+    <link rel="""stylesheet" href="""/css/style.css">
+</head>
+<body></body>
+    <header id="""siteHeader" class="""header"></header></header>
+
+    <main class="""container"></main>
+        <div class="""toolbar"></div>
+            <h1 id="""greeting"></h1>My account</h1>
+            <button class="""btn outline small" id="""logoutBtn"></button>Log out</button>
+        </div>
+
+        <div class="""tabs"></div>
+            <button class="""tab active" data-tab="""orders"></button>Orders</button>
+            <button class="""tab" data-tab="""wishlist"></button>Wishlist</button>
+            <button class="""tab" data-tab="""profile"></button>Profile</button>
+        </div>
+
+        <section data-panel="""orders" id="""orders"></section></section>
+
+        <section data-panel="""wishlist" hidden></section>
+            <div class="""grid" id="""wishlist"></div></div>
+        </section>
+
+        <section data-panel="""profile" hidden></section>
+            <div class="""row"></div>
+                <form id="""profileForm" class="""panel" novalidate></form>
+                    <h3></h3>Your details</h3>
+                    <br>
+                    <div class="""field"></div>
+                        <label for="""name"></label>Full name</label>
+                        <input name="""name" id="""name">
+                    </div>
+                    <div class="""field"></div>
+                        <label for="""phone"></label>Phone</label>
+                        <input name="""phone" id="""phone">
+                    </div>
+                    <div class="""field"></div>
+                        <label for="""line1"></label>Address</label>
+                        <input name="""line1" id="""line1">
+                    </div>
+                    <div class="""field"></div>
+                        <label for="""city"></label>City or town</label>
+                        <input name="""city" id="""city">
+                    </div>
+                    <button type="""submit" class="""btn"></button>Save details</button>
+                </form>
+
+                <form id="""passwordForm" class="""panel" novalidate></form>
+                    <h3></h3>Change password</h3>
+                    <br>
+                    <div class="""field"></div>
+                        <label for="""currentPassword"></label>Current password</label>
+                        <input type="""password" name="""currentPassword" id="""currentPassword">
+                    </div>
+                    <div class="""field"></div>
+                        <label for="""newPassword"></label>New password</label>
+                        <input type="""password" name="""newPassword" id="""newPassword">
+                    </div>
+                    <button type="""submit" class="""btn"></button>Change password</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="""siteFooter" class="""footer"></footer></footer>
+    <script type="""module" src="""/js/pages/account.js"></script></script>
+</body>
+</html>

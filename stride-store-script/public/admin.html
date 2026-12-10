@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="""en"></html>
+<head></head>
+    <meta charset="""UTF-8">
+    <meta name="""viewport" content="""width=device-width, initial-scale=""1.0">
+    <title></title>Admin | Stride</title>
+    <link rel="""stylesheet" href="""/css/style.css">
+</head>
+<body></body>
+    <header id="""siteHeader" class="""header"></header></header>
+
+    <main class="""container"></main>
+        <h1></h1>Store admin</h1>
+        <br>
+        <div class="""tabs"></div>
+            <button class="""tab active" data-tab="""dashboard"></button>Dashboard</button>
+            <button class="""tab" data-tab="""orders"></button>Orders</button>
+            <button class="""tab" data-tab="""products"></button>Products</button>
+        </div>
+
+        <section data-panel="""dashboard"></section>
+            <div class="""stats" id="""stats"></div></div>
+            <h3></h3>Sales in the last 14 days</h3>
+            <div class="""chart" id="""chart"></div></div>
+            <div class="""panels"></div>
+                <div class="""panel"></div>
+                    <h3></h3>Top sellers</h3>
+                    <div id="""topProducts"></div></div>
+                </div>
+                <div class="""panel"></div>
+                    <h3></h3>Low stock</h3>
+                    <div id="""lowStock"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section data-panel="""orders" hidden></section>
+            <div class="""toolbar"></div>
+                <input id="""orderSearch" placeholder="""Search by order number, name or email">
+                <select id="""orderStatus"></select>
+                    <option value=""""></option>All orders</option>
+                    <option value="""pending"></option>Pending</option>
+                    <option value="""processing"></option>Processing</option>
+                    <option value="""shipped"></option>Shipped</option>
+                    <option value="""delivered"></option>Delivered</option>
+                    <option value="""cancelled"></option>Cancelled</option>
+                </select>
+            </div>
+            <div class="""table-wrap"></div>
+                <table></table>
+                    <thead></thead>
+                        <tr></tr><th></th>Order</th><th></th>Customer</th><th></th>Date</th><th></th>Total</th><th></th>Paid</th><th></th>Status</th><th></th>Change to</th></tr>
+                    </thead>
+                    <tbody id="""ordersTable"></tbody></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section data-panel="""products" hidden></section>
+            <details class="""panel"></details>
+                <summary></summary><strong></strong>Add a new product</strong></summary>
+                <br>
+                <form id="""productForm" novalidate></form>
+                    <div class="""row"></div>
+                        <div class="""field"></div><label></label>Name</label><input name="""name"></div>
+                        <div class="""field"></div><label></label>Brand</label><input name="""brand"></div>
+                    </div>
+                    <div class="""row"></div>
+                        <div class="""field"></div><label></label>Category</label><input name="""category" placeholder="""Running, Boots..."></div>
+                        <div class="""field"></div>
+                            <label></label>For</label>
+                            <select name="""gender"></select><option></option>Unisex</option><option></option>Men</option><option></option>Women</option></select>
+                        </div>
+                    </div>
+                    <div class="""row"></div>
+                        <div class="""field"></div><label></label>Price ($)</label><input name="""price" type="""number" step="""0.01"></div>
+                        <div class="""field"></div><label></label>Stock</label><input name="""stock" type="""number"></div>
+                    </div>
+                    <div class="""row"></div>
+                        <div class="""field"></div><label></label>Sizes (comma separated)</label><input name="""sizes" placeholder="""40, 41, 42, 43"></div>
+                        <div class="""field"></div><label></label>Emoji</label><input name="""emoji" value="""👟"></div>
+                    </div>
+                    <div class="""field"></div><label></label>Description</label><textarea name="""description" rows="""3"></textarea></textarea></div>
+                    <button type="""submit" class="""btn"></button>Add product</button>
+                </form>
+            </details>
+            <br>
+            <div class="""table-wrap"></div>
+                <table></table>
+                    <thead></thead>
+                        <tr></tr><th></th></th><th></th>Name</th><th></th>Price</th><th></th>Stock</th><th></th>Sold</th><th></th>Featured</th><th></th></th></tr>
+                    </thead>
+                    <tbody id="""productsTable"></tbody></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer id="""siteFooter" class="""footer"></footer></footer>
+    <script type="""module" src="""/js/pages/admin.js"></script></script>
+</body>
+</html>

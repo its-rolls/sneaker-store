@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="""en"></html>
+<head></head>
+    <meta charset="""UTF-8">
+    <meta name="""viewport" content="""width=device-width, initial-scale=""1.0">
+    <title></title>Checkout | Stride</title>
+    <link rel="""stylesheet" href="""/css/style.css">
+</head>
+<body></body>
+    <header id="""siteHeader" class="""header"></header></header>
+
+    <main class="""container"></main>
+        <h1></h1>Checkout</h1>
+        <br>
+        <div class="""two-col"></div>
+            <form id="""checkoutForm" novalidate></form>
+                <div id="""problems"></div></div>
+
+                <h2></h2>Delivery details</h2>
+                <div class="""row"></div>
+                    <div class="""field"></div>
+                        <label for="""name"></label>Full name</label>
+                        <input name="""name" id="""name" autocomplete="""name">
+                    </div>
+                    <div class="""field"></div>
+                        <label for="""phone"></label>Phone</label>
+                        <input name="""phone" id="""phone" autocomplete="""tel" placeholder="""0712 345 678">
+                    </div>
+                </div>
+                <div class="""row"></div>
+                    <div class="""field"></div>
+                        <label for="""line1"></label>Address</label>
+                        <input name="""line1" id="""line1" autocomplete="""street-address">
+                    </div>
+                    <div class="""field"></div>
+                        <label for="""city"></label>City or town</label>
+                        <input name="""city" id="""city" autocomplete="""address-level2">
+                    </div>
+                </div>
+                <div class="""field"></div>
+                    <label for="""notes"></label>Delivery notes (optional)</label>
+                    <textarea name="""notes" id="""notes" rows="""2" placeholder="""Gate colour, landmark, best time to call..."></textarea></textarea>
+                </div>
+                <div class="""field"></div>
+                    <label></label><input type="""checkbox" name="""saveAddress" checked> Save these details for next time</label>
+                </div>
+
+                <h2></h2>Payment</h2>
+                <div class="""field"></div>
+                    <label class="""pay-option"></label><input type="""radio" name="""paymentMethod" value="""mpesa" checked> M-Pesa on delivery</label>
+                    <label class="""pay-option"></label><input type="""radio" name="""paymentMethod" value="""card"> Card on delivery</label>
+                    <label class="""pay-option"></label><input type="""radio" name="""paymentMethod" value="""cash"> Cash on delivery</label>
+                </div>
+
+                <button type="""submit" class="""btn full" id="""placeOrder"></button>Place order</button>
+            </form>
+
+            <aside class="""summary"></aside>
+                <h3></h3>Your order</h3>
+                <br>
+                <div id="""items"></div></div>
+                <div class="""summary-row"></div><span></span>Subtotal</span><span id="""subtotal"></span></span></div>
+                <div class="""summary-row"></div><span></span>Discount</span><span id="""discount"></span></span></div>
+                <div class="""summary-row"></div><span></span>Delivery</span><span id="""shipping"></span></span></div>
+                <div class="""summary-row total"></div><span></span>Total</span><span id="""total"></span></span></div>
+                <a href="""/cart" class="""muted"></a>Edit cart</a>
+            </aside>
+        </div>
+    </main>
+
+    <footer id="""siteFooter" class="""footer"></footer></footer>
+    <script type="""module" src="""/js/pages/checkout.js"></script></script>
+</body>
+</html>
